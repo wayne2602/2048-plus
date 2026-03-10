@@ -1,0 +1,2 @@
+# 告诉GitHub Pages不要使用Jekyll处理
+# 这样我们的静态文件会直接服务

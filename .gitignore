@@ -1,0 +1,15 @@
+# 忽略文件
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 测试文件
+test_game.html
+test_access.html
+manual_test.js
+测试报告.md
+
+# 开发文件
+游戏设计方案.md
+server.js
